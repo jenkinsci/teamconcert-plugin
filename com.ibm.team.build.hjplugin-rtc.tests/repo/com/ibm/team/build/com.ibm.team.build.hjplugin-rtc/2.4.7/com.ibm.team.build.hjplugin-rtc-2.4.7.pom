@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.ibm.team.build</groupId>
+  <artifactId>com.ibm.team.build.hjplugin-rtc</artifactId>
+  <version>2.4.7</version>
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+    <maven.compiler.target>21</maven.compiler.target>
+    <tycho-version>4.0.10</tycho-version>
+    <rtc-client-p2repo-url>${RTC_Client_p2Repo}</rtc-client-p2repo-url>
+    <java.version>21</java.version>
+    <maven.compiler.source>21</maven.compiler.source>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <rtcJarVersion>${project.version}</rtcJarVersion>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <project.build.outputEncoding>UTF-8</project.build.outputEncoding>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>com.ibm.icu</groupId>
+      <artifactId>icu4j</artifactId>
+      <version>75.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>net.java.dev.jna</groupId>
+      <artifactId>jna-platform</artifactId>
+      <version>5.14.0</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+  <repositories>
+    <repository>
+      <id>rtc-401</id>
+      <url>${rtc-client-p2repo-url}</url>
+      <layout>p2</layout>
+    </repository>
+    <repository>
+      <id>eclipse-release</id>
+      <url>https://download.eclipse.org/releases/2024-09</url>
+      <layout>p2</layout>
+    </repository>
+  </repositories>
+</project>
